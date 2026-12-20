@@ -6,9 +6,14 @@ Code, data summaries and manuscript for
 
 > M. G. Frasch, *Isolating the antisymmetric sector of a nonreciprocal colloidal model: kinetic
 > unjamming, transient arrested coarsening, and irreversibility without coarse-grained
-> circulation* (2026). Zenodo, DOI [10.5281/zenodo.22759185](https://doi.org/10.5281/zenodo.22759185)
-> (concept DOI 10.5281/zenodo.22759184 resolves to the latest version). Source `paper/PAPER.md`,
-> typeset `paper/paper.pdf`.
+> circulation* (2026). Preprint, Zenodo, DOI
+> [10.5281/zenodo.25434967](https://doi.org/10.5281/zenodo.25434967).
+
+The code is archived separately at Zenodo, DOI
+[10.5281/zenodo.22759185](https://doi.org/10.5281/zenodo.22759185) (concept DOI
+10.5281/zenodo.22759184 resolves to the latest version). Source `paper/PAPER.md`, typeset
+`paper/paper.pdf`; the posted preprint (DOI on page 1, data and code DOIs, use of AI tools) is built
+from `paper/zenodo_alphaxiv_2026-12-19/main.tex`.
 
 ## Why this study exists
 
